@@ -1,2 +1,2 @@
 # smartwatwerfountain
-using simple stack we made this project
+using simple stack we make it this project
